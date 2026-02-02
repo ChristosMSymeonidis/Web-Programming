@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Form</title>
+   
+</head>
+
+<body>
+    <form method="POST" action="insertStud.php">
+        <h2>Insert Student Data</h2>
+
+        <!-- Student ID (auto-incremented, optional input) -->
+        <!-- Uncomment if you need to allow ID input -->
+        <!-- <label for="sid">Student ID:</label>
+        <input type="number" id="sid" name="sid" placeholder="Auto-generated"> -->
+
+        <!-- Student Admission Number -->
+        <label for="sam">Student Admission Number:</label>
+		<input type="number" id="sam" name="sam" required placeholder="Enter admission number">
+<br>
+        <!-- Student Name -->
+        <label for="sname">Student Name:</label>
+        <input type="text" id="sname" name="sname" maxlength="15" required placeholder="Enter first name">
+<br>
+        <!-- Student Surname -->
+        <label for="ssurname">Student Surname:</label>
+        <input type="text" id="ssurname" name="ssurname" maxlength="20" required placeholder="Enter surname">
+<br>
+        <!-- Student's Father Name -->
+        <label for="sfather">Father's Name:</label>
+        <input type="text" id="sfather" name="sfather" maxlength="15" required placeholder="Enter father's name">
+<br>
+        <!-- Student Year -->
+        <label for="syear">Year:</label>
+        <input type="number" id="syear" name="syear" required placeholder="Enter year">
+<br>
+        <!-- Submit Button -->
+        <button type="submit">Submit</button>
+    </form>
+    <div class="link-container">
+        <a href="studList.php">See the Student List</a>
+    </div>
+</body>
+
+</html>

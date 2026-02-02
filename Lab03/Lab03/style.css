@@ -1,0 +1,147 @@
+body {
+	color: #c0c1c1;
+	font-size: 12pt;
+	font-family: Arial, Helvetica, sans-serif;
+	margin-left: 50px;
+	width: 1180px;
+	line-height: 25px;
+	padding: 10px;
+	position: absolute;
+
+	background-color: rgb(14, 14, 14);
+}
+
+nav ul {
+	list-style-type: none;
+	position: relative;
+	left: 650px;
+}
+
+nav ul li {
+	float: left;
+	width: 80px;
+	margin-left: 10x;
+	margin-right: 10px;
+	padding-left: 4px;
+	background-color: #3ca9cd;
+}
+
+nav ul li a {
+	color: #d9dada;
+	text-decoration: none;
+}
+
+nav ul li a:active {
+	color: white;
+}
+
+#banner {
+	padding: 30px;
+	height: 200px;
+	width: 1120px;
+	text-align: center;
+	position: relative;
+	margin-top: 150px;
+
+	background-color: white;
+}
+
+#banner textarea {
+	text-align: center;
+	font-size: 35px;
+	width: 100%;
+	height: 100%;
+	resize: none;
+	letter-spacing: 11px;
+	color: #959797;
+	border: none;
+}
+
+#banner textarea:focus {
+	border: none;
+	outline: none;
+}
+
+section {
+	position: relative;
+	display: inline-block;
+	left: 60px;
+	width: 865px;
+
+	color: #6b6b6b;
+}
+
+section div.content {
+	background-color: white;
+	margin-top: 60px;
+	margin-bottom: 60px;
+	padding: 30px;
+}
+
+aside {
+	width: 180px;
+	position: relative;
+	display: inline-block;
+
+	margin-top: 60px;
+	margin-bottom: 60px;
+	padding: 30px;
+}
+
+footer {
+	width: 1120px;
+	background-color: #3ca9cd;
+	position: absolute;
+	color: #addbea;
+	padding: 30px;
+	margin-bottom: 60px;
+}
+
+#footerMain {
+	float: left;
+	width: 805px;
+	margin-left: 30px;
+	position: relative;
+}
+
+#footer_ul {
+	margin: 0px;
+	padding: 0px;
+	list-style-type: none;
+}
+
+#footer_ul li {
+	float: left;
+	width: 70px;
+	text-align: center;
+}
+
+#footer_ul li a {
+	color: #d9dada;
+}
+
+#footer_ul li a:active {
+	color: white;
+}
+
+#footerSidebar {
+	float: left;
+	width: 265px;
+	position: relative;
+}
+
+#footerSidebar_ul {
+}
+
+#footerSidebar_ul li {
+	width: 100px;
+	text-align: center;
+}
+
+#footerSidebar_ul li a {
+	color: #d9dada;
+}
+
+#footerSidebar_ul li a:active {
+	color: white;
+}

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <script src="func.js"></script>
+</head>
+
+<body onload="greetUser()">
+    <h1 id="greeting"></h1>
+    <form name="calculator">
+        <p id="display"></p>
+        <input type="text" id="inputBox" oninput="updateDisplay()" onkeypress="validateInput(event)  ">
+        <br>
+        <button style="width: 35px; height: 35px;" type="button" onclick="clearDisplay()">C</button>
+        <button style="width: 35px; height: 35px;" type="button" onclick="convertToCelsius()">&deg;C</button>
+        <button style="width: 35px; height: 35px;" type="button" onclick="convertToFahrenheit()">&deg;F</button>
+        <button style="width: 35px; height: 35px;" type="button" onclick="appendNumber('/')">/</button>
+        <br>
+        <button style="width: 35px; height: 35px;" type="button" onclick="appendNumber('7')">7</button>
+        <button style="width: 35px; height: 35px;" type="button" onclick="appendNumber('8')">8</button>
+        <button style="width: 35px; height: 35px;" type="button" onclick="appendNumber('9')">9</button>
+        <button style="width: 35px; height: 35px;" type="button" onclick="appendNumber('*')">*</button>
+        <br>
+        <button style="width: 35px; height: 35px;" type="button" onclick="appendNumber('4')">4</button>
+        <button style="width: 35px; height: 35px;" type="button" onclick="appendNumber('5')">5</button>
+        <button style="width: 35px; height: 35px;" type="button" onclick="appendNumber('6')">6</button>
+        <button style="width: 35px; height: 35px;" type="button" onclick="appendNumber('-')">-</button>
+        <br>
+        <button style="width: 35px; height: 35px;" type="button" onclick="appendNumber('1')">1</button>
+        <button style="width: 35px; height: 35px;" type="button" onclick="appendNumber('2')">2</button>
+        <button style="width: 35px; height: 35px;" type="button" onclick="appendNumber('3')">3</button>
+        <button style="width: 35px; height: 35px;" type="button" onclick="appendNumber('+')">+</button>
+        <br>
+        <button style="width: 74px; height: 35px;" type="button" onclick="appendNumber('0')">0</button>
+        <button style="width: 35px; height: 35px;" type="button" onclick="calculate()">,</button>
+        <button style="width: 35px; height: 35px;" type="button" onclick="calculate()"> = </button>
+
+
+        <br>
+
+    </form>
+</body>
+
+</html>

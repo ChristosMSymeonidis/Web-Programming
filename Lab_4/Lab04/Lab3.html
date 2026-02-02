@@ -1,0 +1,50 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" >
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <title>Επικοινωνία</title>
+</head>
+
+<body>
+
+<form method="get" action="http://localhost/Lab04/lab3.php" enctype="multipart/form-data">
+<table border=0>
+<tr><td><b>Ονοματεπώνυμο:</b></td><td><input type="text" size="50"  name="name" value="Όνομα και επώνυμο"/></td></tr>
+
+<tr><td><b>Θέμα επικοινωνίας:</b><br/></td><td>
+<p>
+<input type="checkbox" name="ginfo" value="1" />Γενικές Πληροφορίες<br/>
+<input type="checkbox" name="sinfo" value="2"/>Ειδικές πληροφορίες <br/>
+<input type="checkbox" name="interview" value="3" />Συνέντευξη</td></tr>
+
+<tr><td><b>Ηλιακή ομάδα:</b></td><td>
+<p><select name="age">
+<option value="A1" >18-21</option>
+<option value="A2" >22-25</option>
+<option value="A3">25-30</option>
+<option value="A4" selected="selected" >άνω των 30</option>
+</select></td></tr>
+
+
+<tr><td><b>Εκπαίδευση: </b></td><td><br />
+
+<input type="radio" name="education" value="NO" />Λύκειο<br/>
+<input type="radio" name="education" value="ΒACHELOR" selected="selected" />Πτυχίο<br/>
+<input type="radio" name="education" value="ΜASTER" />Μεταπτυχιακό<br/>
+<input type="radio" name="education" value="PHD" />Διδακτορικό<br/><br /></td></tr>
+
+
+<tr><td><b>CV:</b></td><td> <br /><input type="file" name="cvfile" id="cvfile"/><br/><br /></td></tr>
+
+<tr><td><b>Μήνυμα:</b></td><td><br /><textarea name="message"></textarea><br /></td></tr>
+
+<tr><td><b>Σημερινή ημερομηνία:</b></td><td><br /><input type="date" id="date" name="cdate"/><br /></td></tr> 
+
+<tr><td><b>Ημερομηνία γέννησης:</b></td><td><br /><input type="date" id="date" name="bdate"/><br /></td></tr> 
+
+<tr><td></td><td><br /><input type="submit" name="submit" value="Αποστολή"/><br /></td></tr>
+
+</table>
+</form>
+</body>
+</html>
